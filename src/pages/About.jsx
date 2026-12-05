@@ -12,7 +12,7 @@ function About() {
       </div>
 
       <div className="container">
-        <h1>About</h1>
+        <h1>Bio</h1>
 
         <section className="about-section">
           <p>
