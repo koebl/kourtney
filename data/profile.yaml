@@ -33,6 +33,8 @@ degrees:
     date: "2022"
 
 navigation:
+  - name: "About"
+    link: "/about"
   - name: "Research"
     link: "/publications"
   - name: "Teaching"
