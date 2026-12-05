@@ -5,7 +5,7 @@ function About() {
     <div className="about">
       <div className="hero-section">
         <img
-          src="/img/headpic/home.jpg"
+          src="/img/headpic/about.jpg"
           alt="About Kourtney Koebel"
           className="hero-image"
         />
